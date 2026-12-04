@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Iker Garcinuño · Portfolio</title>
-<meta name="description" content="Iker Garcinuño Fernández. Ayudo a transformar empresas para las nuevas generaciones: digitalización, captación de clientes y talento joven. LEINN · Mondragon Unibertsitatea.">
+<meta name="description" content="Iker Garcinuño busca prácticas en una empresa de reformas en Bizkaia desde enero de 2027: procesos, coordinación de gremios y talento joven. LEINN · Mondragon Unibertsitatea.">
 <meta property="og:title" content="Iker Garcinuño · Portfolio">
-<meta property="og:description" content="Digitalización, captación de clientes y talento joven para empresas de reformas y pymes.">
-<meta property="og:image" content="assets/hero-taj-mahal.jpg">
+<meta property="og:description" content="Busco prácticas en una empresa de reformas: procesos, coordinación de gremios y talento joven.">
+<meta property="og:image" content="https://ikgarcinuno19-glitch.github.io/assets/retrato-hero.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,8 +21,9 @@
   --bone-2:rgba(239,238,236,.76);
   --bone-3:rgba(239,238,236,.6);
   --line:rgba(239,238,236,.22);
-  --red:#F53B1E;
-  --red-h:#FF5A3F;
+  --acc:#F2B705;
+  --acc-h:#FFCB2E;
+  --acc-ink:#8A5200; /* el amarillo, legible sobre fondo claro */
   --r:18px;
   --r-s:12px;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -31,21 +32,21 @@
   --script:"Mrs Saint Delafield",cursive;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:var(--red) var(--ground)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-color:var(--acc) var(--ground)}
 body{margin:0;background:var(--ground);color:var(--bone);font-family:"Archivo",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
-::selection{background:var(--red);color:var(--bone)}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--ground)}::-webkit-scrollbar-thumb{background:#2a2a2a;border-radius:8px}::-webkit-scrollbar-thumb:hover{background:var(--red)}
+::selection{background:var(--acc);color:var(--ground)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--ground)}::-webkit-scrollbar-thumb{background:#2a2a2a;border-radius:8px}::-webkit-scrollbar-thumb:hover{background:var(--acc)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .osd{font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
 .wrap{padding-inline:var(--gut);max-width:1440px;margin-inline:auto}
 .h2{margin:0 0 clamp(18px,2.4vw,28px);font-family:var(--display);font-weight:400;font-size:clamp(40px,5.4vw,84px);line-height:.95;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance}
-.h2 em{font-style:normal;color:var(--red)}
-.kicker{display:inline-flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--red)}
-.kicker::before{content:"";width:34px;height:1px;background:currentColor}
-.script{font-family:var(--script);font-weight:400;color:var(--red);text-transform:none;letter-spacing:0;line-height:1}
+.h2 em{font-style:normal;color:var(--acc)}
+.kicker{display:inline-flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--acc)}
+.kicker::before{content:"";width:38px;height:11px;border-inline:1.5px solid;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat}
+.script{font-family:var(--script);font-weight:400;color:var(--acc);text-transform:none;letter-spacing:0;line-height:1}
 section p strong{color:var(--bone);font-weight:650}
 
 /* missing image placeholder */
@@ -58,43 +59,47 @@ section p strong{color:var(--bone);font-weight:650}
 .rnav{position:fixed;right:clamp(10px,1.6vw,26px);top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
 .rnav a span{padding:3px 9px;border-radius:999px;background:rgba(10,10,10,.85);color:var(--bone)}
 .rnav.light a{color:rgba(10,10,10,.55)}
-.rnav.light a[aria-current="true"]{color:var(--red)}
+.rnav.light a[aria-current="true"]{color:var(--acc-ink)}
 .rnav a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--bone-3);transition:color .3s}
 .rnav a span{opacity:0;transform:translateX(6px);transition:opacity .3s,transform .3s var(--ease)}
 .rnav a i{width:9px;height:9px;border:1.5px solid currentColor;border-radius:50%;transition:background .3s,transform .3s var(--ease)}
 .rnav a:hover span,.rnav a:focus-visible span{opacity:1;transform:none}
-.rnav a[aria-current="true"]{color:var(--red)}
-.rnav a[aria-current="true"] i{background:var(--red);transform:scale(1.35)}
+.rnav a[aria-current="true"]{color:var(--acc)}
+.rnav a[aria-current="true"] i{background:var(--acc);transform:scale(1.35)}
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
-.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;z-index:-2;filter:saturate(.85)}
+.plan{position:absolute;inset:0;width:100%;height:100%;z-index:-2;fill:none;stroke:var(--bone)}
+.plan .wall{stroke-width:9;stroke-opacity:.34}
+.plan .thin{stroke-width:1.6;stroke-opacity:.4}
+.plan .cota{stroke:var(--acc);stroke-width:1.6;stroke-opacity:.75}
+.plan text{fill:var(--acc);stroke:none;font:600 17px "Archivo",sans-serif;text-anchor:middle}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(90deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,.8) 45%,rgba(10,10,10,.35) 78%,rgba(10,10,10,.55) 100%),
-  linear-gradient(0deg,rgba(10,10,10,1) 0%,rgba(10,10,10,0) 30%)}
+  linear-gradient(90deg,rgba(10,10,10,.96) 0%,rgba(10,10,10,.82) 42%,rgba(10,10,10,.1) 78%),
+  linear-gradient(0deg,rgba(10,10,10,1) 0%,rgba(10,10,10,0) 24%)}
 .tele{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:clamp(24px,3.2vw,40px) var(--gut) 0;color:var(--bone-2)}
 .tele .mono{font-family:var(--display);font-size:26px;letter-spacing:.02em;color:var(--bone)}
-.tele .mono i{font-style:normal;color:var(--red)}
+.tele .mono i{font-style:normal;color:var(--acc)}
 .tele .chips{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
 .tele .chips span{padding:6px 12px;border-radius:999px;background:rgba(239,238,236,.08);border:1px solid rgba(239,238,236,.14);color:var(--bone);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .hero-main{flex:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(24px,5vw,90px);align-items:center;padding:clamp(28px,5vh,60px) var(--gut) clamp(90px,14vh,150px)}
 .name{position:relative;margin:0;font-family:var(--display);font-weight:400;font-size:clamp(64px,10.5vw,168px);line-height:.86;letter-spacing:.005em;text-transform:uppercase}
 .name span{display:block}
-.name .l2{color:var(--red)}
+.name .l2{color:var(--acc)}
 .lede{margin:clamp(34px,5vh,52px) 0 0;max-width:36ch;font-size:clamp(18px,1.6vw,23px);line-height:1.45}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,4vh,36px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--bone-3);color:var(--bone);text-decoration:none;font-weight:650;font-size:15px;letter-spacing:.02em;background:rgba(10,10,10,.35);transition:background .3s var(--ease),border-color .3s}
 .btn:hover{border-color:var(--bone);background:rgba(239,238,236,.08)}
-.btn.prime{background:var(--red);border-color:var(--red)}
-.btn.prime:hover{background:var(--red-h);border-color:var(--red-h)}
+.btn.prime{background:var(--acc);border-color:var(--acc);color:var(--ground)}
+.btn.prime:hover{background:var(--acc-h);border-color:var(--acc-h)}
 .btn svg{width:18px;height:18px}
 .visor{position:relative;justify-self:center;width:min(100%,360px);margin:0;isolation:isolate}
 .visor img,.visor .ph{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 100%;border-radius:var(--r);border:1px solid rgba(239,238,236,.18);box-shadow:0 30px 60px -24px rgba(0,0,0,.7);background:#000}
-.visor::before{content:"";position:absolute;inset:auto -14px -14px auto;width:62%;height:62%;border-radius:var(--r);background:var(--red);z-index:-1}
+.visor::before{content:"";position:absolute;inset:auto -14px -14px auto;width:62%;height:62%;border-radius:var(--r);background:var(--acc);z-index:-1}
 .route-out{position:absolute;left:var(--gut);right:var(--gut);bottom:clamp(30px,5vh,48px);display:flex;align-items:center;gap:16px;color:var(--bone-2)}
 .route-out .dash{flex:1;height:1px;background:rgba(239,238,236,.2)}
 .route-out a{text-decoration:none;display:flex;align-items:center;gap:10px}
-.route-out svg{width:16px;height:16px;color:var(--red)}
+.route-out svg{width:16px;height:16px;color:var(--acc)}
 
 .boot .tele,.boot .lede,.boot .acts,.boot .visor,.boot .route-out{opacity:0;transform:translateY(14px)}
 .boot .name span{clip-path:inset(0 0 100% 0);transform:translateY(.3em)}
@@ -104,12 +109,13 @@ section p strong{color:var(--bone);font-weight:650}
 .go .lede{transition-delay:.35s}.go .acts{transition-delay:.45s}.go .visor{transition-delay:.25s}.go .route-out{transition-delay:.7s}.go .tele{transition-delay:.5s}
 
 /* ---------- stats band ---------- */
-.band{border-block:1px solid var(--line);background:var(--ground-2)}
+.band::before{content:"";display:block;height:12px;background:repeating-linear-gradient(-45deg,var(--acc) 0 18px,var(--ground) 18px 36px)}
+.band{border-bottom:1px solid var(--line);background:var(--ground-2)}
 .band .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .stat{padding:clamp(20px,2.6vw,34px) clamp(10px,1.4vw,20px)}
 .stat+.stat{border-left:1px solid var(--line)}
 .stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(32px,3.6vw,56px);line-height:1;color:var(--bone)}
-.stat b i{font-style:normal;color:var(--red)}
+.stat b i{font-style:normal;color:var(--acc)}
 .stat span{display:block;margin-top:8px;color:var(--bone-3)}
 
 /* ---------- about ---------- */
@@ -120,47 +126,47 @@ section p strong{color:var(--bone);font-weight:650}
 .about .big-p{font-size:clamp(20px,1.8vw,26px);line-height:1.4;color:var(--bone);max-width:30ch}
 .values{margin:32px 0 0;border-top:1px solid var(--line)}
 .values div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
-.values dt{color:var(--red)}
+.values dt{color:var(--acc)}
 .values dd{margin:0;color:var(--bone)}
 .values dd span{display:block;color:var(--bone-2);font-size:16px}
 .globe figure{margin:0;position:relative}
 .globe img,.globe .ph{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 55%;border-radius:var(--r-s)}
 .globe figcaption{margin-top:10px;color:var(--bone-3)}
-.globe .tag{position:absolute;left:16px;top:16px;padding:6px 12px;border-radius:999px;background:var(--red);color:var(--bone)}
+.globe .tag{position:absolute;left:16px;top:16px;padding:6px 12px;border-radius:999px;background:var(--acc);color:var(--ground)}
 .cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .city{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px}
-.city i{width:6px;height:6px;border-radius:50%;background:var(--red)}
+.city i{width:6px;height:6px;border-radius:50%;background:var(--acc)}
 
 /* three pillars */
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(50px,7vw,90px)}
 .pill{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);background:var(--ground-2);overflow:hidden;transition:border-color .4s,transform .5s var(--ease)}
-.pill:hover{border-color:var(--red);transform:translateY(-4px)}
+.pill:hover{border-color:var(--acc);transform:translateY(-4px)}
 .pill .im{aspect-ratio:16/10;overflow:hidden}
 .pill .im img,.pill .im .ph{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .pill:hover .im img{transform:scale(1.04)}
 .pill .tx{padding:22px 24px 26px}
-.pill .n{color:var(--red)}
+.pill .n{color:var(--acc)}
 .pill h3{margin:8px 0 10px;font-family:var(--display);font-weight:400;font-size:clamp(24px,2.1vw,32px);line-height:1;text-transform:uppercase}
 .pill p{margin:0;color:var(--bone-2);font-size:16px}
-.pill .ex{display:block;margin:0 0 12px;color:var(--red);font-weight:700;font-size:17px;line-height:1.3}
+.pill .ex{display:block;margin:0 0 12px;color:var(--acc);font-weight:700;font-size:17px;line-height:1.3}
 .pill .tx{display:flex;flex-direction:column;flex:1}
-.pill .proof{align-self:flex-start;margin-top:auto;transform:translateY(10px);padding:6px 12px;border-radius:999px;background:rgba(245,59,30,.14);border:1px solid rgba(245,59,30,.45);color:var(--bone);font-weight:650;font-size:14px}
+.pill .proof{align-self:flex-start;margin-top:auto;transform:translateY(10px);padding:6px 12px;border-radius:999px;background:rgba(242,183,5,.14);border:1px solid rgba(242,183,5,.45);color:var(--bone);font-weight:650;font-size:14px}
 
 /* ---------- LEINN ---------- */
-.leinn{position:relative;padding:clamp(80px,10vw,140px) 0;background:var(--bone);color:var(--ground)}
-.leinn .kicker{color:var(--red)}
+.leinn{--acc:var(--acc-ink);position:relative;padding:clamp(80px,10vw,140px) 0;background:var(--bone);color:var(--ground)}
+.leinn .kicker{color:var(--acc)}
 .leinn-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,96px);align-items:start}
-.leinn .acr{display:flex;flex-wrap:wrap;gap:0 .25em;margin:0 0 8px;font-family:var(--display);font-size:clamp(80px,13vw,210px);line-height:.85;text-transform:uppercase;color:var(--red)}
+.leinn .acr{display:flex;flex-wrap:wrap;gap:0 .25em;margin:0 0 8px;font-family:var(--display);font-size:clamp(80px,13vw,210px);line-height:.85;text-transform:uppercase;color:var(--ground)}
 .leinn .full{margin:0 0 26px;font-weight:700;font-size:clamp(18px,1.5vw,22px)}
 .leinn p{margin:0 0 1.1em;max-width:60ch;font-size:clamp(17px,1.25vw,19px);color:rgba(10,10,10,.78)}
 .leinn p strong{color:var(--ground)}
 .how{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:h}
 .how li{counter-increment:h;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:18px 20px;border-radius:var(--r-s);background:#fff;border:1px solid rgba(10,10,10,.08)}
-.how li::before{content:counter(h,decimal-leading-zero);font-family:var(--display);font-size:30px;line-height:1;color:var(--red)}
+.how li::before{content:counter(h,decimal-leading-zero);font-family:var(--display);font-size:30px;line-height:1;color:var(--acc)}
 .how b{display:block;font-size:17px}
 .how span{display:block;color:rgba(10,10,10,.68);font-size:15.5px;line-height:1.5}
 .kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:2px solid var(--ground)}
-.kit h3{margin:0 0 12px;color:var(--red)}
+.kit h3{margin:0 0 12px;color:var(--acc)}
 .kit ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;gap:8px}
 .kit li{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid rgba(10,10,10,.2);background:#fff;font-weight:600;font-size:15px}
 .kit .lg{flex:0 0 auto;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;overflow:hidden}
@@ -168,22 +174,22 @@ section p strong{color:var(--bone);font-weight:650}
 .kit .lg.flag svg{width:100%;height:100%}
 
 /* ---------- Rivia ---------- */
-.base{padding:clamp(80px,9vw,120px) 0 clamp(20px,3vw,40px)}
+.base{padding:clamp(80px,9vw,120px) 0 0}
 .base-card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding:clamp(28px,4vw,52px);border:1px solid var(--line);border-radius:var(--r);background:var(--ground-2)}
-.pad{width:clamp(160px,17vw,240px);aspect-ratio:1;display:grid;place-items:center;border-radius:var(--r);background:var(--red)}
+.pad{width:clamp(160px,17vw,240px);aspect-ratio:1;display:grid;place-items:center;border-radius:var(--r);background:var(--acc)}
 .pad span{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(40px,4.4vw,64px);letter-spacing:-.04em;color:var(--ground)}
 .base-card .h2{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
-.base-card .yr{color:var(--red);font-family:"Archivo",sans-serif}
+.base-card .yr{color:var(--acc);font-family:"Archivo",sans-serif}
 .base-card p{margin:0 0 14px;max-width:62ch;color:var(--bone-2);font-size:clamp(17px,1.25vw,19px)}
 .rv-data{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 18px}
 .rv-data div{padding:14px 16px;border-radius:var(--r-s);border:1px solid var(--line)}
-.rv-data b{display:block;font-family:var(--display);font-weight:400;font-size:30px;line-height:1.05;color:var(--red)}
+.rv-data b{display:block;font-family:var(--display);font-weight:400;font-size:30px;line-height:1.05;color:var(--acc)}
 .rv-data span{color:var(--bone-2);font-size:14.5px}
 .down{display:inline-flex;gap:10px;align-items:center;font-weight:600}
-.down svg{width:16px;height:16px;color:var(--red)}
+.down svg{width:16px;height:16px;color:var(--acc)}
 
 /* ---------- projects ---------- */
-.route{padding:clamp(20px,3vw,40px) 0 clamp(70px,9vw,120px)}
+.route{padding:clamp(60px,7vw,100px) 0 clamp(20px,3vw,40px)}
 .route-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
 .route-head p{margin:0;color:var(--bone-3)}
 .rail{display:flex;justify-content:flex-start;gap:clamp(20px,3vw,44px);overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 6px 14px;margin-top:clamp(20px,3vw,34px);scrollbar-width:none}
@@ -196,7 +202,7 @@ section p strong{color:var(--bone);font-weight:650}
 .wp .nm{font-weight:700;font-size:15px;line-height:1.2;text-align:center}
 .wp:hover .mk{transform:translateY(-6px)}
 .wp[aria-selected="true"] .mk{transform:translateY(-6px) scale(1.06);box-shadow:0 0 0 3px var(--ground),0 0 0 7px var(--pc),0 18px 40px -12px var(--pc)}
-.panel{--c:#F53B1E;position:relative;margin-top:clamp(18px,2vw,26px);overflow:hidden;isolation:isolate;background:color-mix(in oklab,var(--c) 22%,var(--ground));border:1px solid color-mix(in oklab,var(--c) 55%,transparent);border-radius:var(--r);transition:background .7s var(--ease),border-color .7s var(--ease)}
+.panel{--c:#F2B705;position:relative;margin-top:clamp(18px,2vw,26px);overflow:hidden;isolation:isolate;background:color-mix(in oklab,var(--c) 22%,var(--ground));border:1px solid color-mix(in oklab,var(--c) 55%,transparent);border-radius:var(--r);transition:background .7s var(--ease),border-color .7s var(--ease)}
 .status{display:flex;justify-content:space-between;gap:16px;padding:16px clamp(22px,3vw,40px);border-bottom:1px solid color-mix(in oklab,var(--c) 50%,transparent);color:var(--bone-2)}
 .status .live{color:var(--bone)}
 .pbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);padding:clamp(24px,3.4vw,46px) clamp(22px,3vw,40px) clamp(28px,3.6vw,48px)}
@@ -210,26 +216,41 @@ section p strong{color:var(--bone);font-weight:650}
 .plabel .hl dd{color:var(--bone)}
 .pdesc{margin:0;max-width:60ch;font-size:clamp(17px,1.25vw,19px)}
 .pnums{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.pnums span{padding:7px 13px;border-radius:999px;background:rgba(10,10,10,.45);border:1px solid color-mix(in oklab,var(--bone) 20%,transparent);font-weight:600;font-size:14.5px}
+.pnums span,.pnums li{padding:7px 13px;border-radius:999px;background:rgba(10,10,10,.45);border:1px solid color-mix(in oklab,var(--bone) 20%,transparent);font-weight:600;font-size:14.5px}
 .took{margin-top:24px;padding-top:18px;border-top:1px dashed color-mix(in oklab,var(--bone) 35%,transparent)}
-.took .osd{color:var(--c);filter:brightness(1.4)}
+.took .osd,.obra .osd{color:color-mix(in oklab,var(--c) 70%,var(--bone))}
 .took p{margin:6px 0 0;font-size:clamp(18px,1.45vw,21px);font-weight:600;line-height:1.4;max-width:46ch}
 .shot{margin:0;align-self:start}
 .shot .img{aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-s);background:rgba(10,10,10,.5);box-shadow:0 24px 50px -24px rgba(0,0,0,.6)}
 .shot .img.tall{aspect-ratio:4/5}
 .shot img,.shot .ph{width:100%;height:100%;object-fit:cover}
-.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.thumbs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;margin-top:8px}
 .thumbs img,.thumbs .ph{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px}
 .shot .meta{margin-top:10px;color:var(--bone-3);line-height:1.5}
 .swap{transition:opacity .45s var(--ease),transform .6s var(--ease),filter .5s var(--ease)}
 .swap.out{opacity:0;transform:translateY(10px);filter:blur(6px)}
+
+/* ficha de construcción: problemas y empresas */
+.obra{grid-column:1/-1;padding-top:clamp(22px,2.6vw,34px);border-top:1px solid color-mix(in oklab,var(--c) 50%,transparent)}
+.obra h4{margin:0 0 14px}
+.obra ul{margin:0;padding:0;list-style:none}
+.probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.probs li{display:flex;flex-direction:column;padding:20px 22px;border-radius:var(--r-s);background:rgba(10,10,10,.5);border-top:4px solid var(--c)}
+.probs h5{margin:0 0 8px;font-family:var(--display);font-weight:400;font-size:clamp(24px,2.1vw,32px);line-height:1;text-transform:uppercase}
+.probs p{margin:0 0 14px;color:var(--bone-2);font-size:16px;line-height:1.5}
+.probs .do{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--line);color:var(--bone)}
+.probs .do b{display:block;color:var(--c);font-size:14px}
+.cos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:clamp(26px,3vw,38px)}
+.work li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.work span{color:var(--bone-2)}
+.obra .pnums{margin-top:0}
 
 /* ---------- reformas ---------- */
 .ref{position:relative;padding:clamp(80px,10vw,140px) 0;border-top:1px solid var(--line)}
 .ref-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);align-items:end}
 .ref-head p{margin:0;color:var(--bone-2);font-size:clamp(17px,1.3vw,20px);max-width:48ch}
 .skills{margin-top:clamp(36px,4vw,60px);display:grid;gap:clamp(12px,1.4vw,18px)}
-.sk{--a:var(--red);display:grid;grid-template-columns:70px minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(18px,3vw,44px);align-items:start;padding:clamp(22px,2.6vw,34px) 0;border-top:2px solid var(--a);transition:background .5s var(--ease)}
+.sk{--a:var(--acc);display:grid;grid-template-columns:70px minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(18px,3vw,44px);align-items:start;padding:clamp(22px,2.6vw,34px) 0;border-top:2px solid var(--a);transition:background .5s var(--ease)}
 .sk:nth-child(odd){margin-right:clamp(0px,7vw,110px)}
 .sk:nth-child(even){margin-left:clamp(0px,7vw,110px)}
 .sk:hover{background:linear-gradient(90deg,color-mix(in oklab,var(--a) 14%,transparent),transparent 70%)}
@@ -249,15 +270,16 @@ section p strong{color:var(--bone);font-weight:650}
 .land::before{content:"";position:absolute;top:0;bottom:0;right:0;width:46%;z-index:-1;background:url(assets/retrato.png) 70% 100%/auto 100% no-repeat;-webkit-mask-image:radial-gradient(ellipse 42% 62% at 64% 58%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 42% 62% at 64% 58%,#000 45%,transparent 100%)}
 .land .big{position:relative;margin:0;font-family:var(--display);font-weight:400;font-size:clamp(70px,13vw,200px);line-height:.86;text-transform:uppercase}
 .land .big .script{position:absolute;left:20%;bottom:-.5em;font-size:.78em;transform:rotate(-8deg)}
-.land p{margin:clamp(60px,7vw,100px) 0 0;max-width:40ch;font-size:clamp(19px,1.7vw,24px);line-height:1.4}
+.land .big em{display:block;font-style:normal;color:var(--acc)}
+.land p{margin:clamp(28px,3.4vw,48px) 0 0;max-width:40ch;font-size:clamp(19px,1.7vw,24px);line-height:1.4}
 .contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin-top:clamp(30px,4vw,48px)}
 .contact a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-s);text-decoration:none;background:var(--ground-2);transition:border-color .3s,background .3s}
-.contact a:hover{border-color:var(--red);background:rgba(245,59,30,.1)}
-.contact a .osd{color:var(--red)}
+.contact a:hover{border-color:var(--acc);background:rgba(242,183,5,.1)}
+.contact a .osd{color:var(--acc)}
 .contact a b{font-weight:650;font-size:17px;overflow-wrap:anywhere}
-.contact a.prime{background:var(--red);border-color:var(--red)}
-.contact a.prime .osd{color:var(--bone)}
-.contact a.prime:hover{background:var(--red-h)}
+.contact a.prime{background:var(--acc);border-color:var(--acc);color:var(--ground)}
+.contact a.prime .osd{color:var(--ground)}
+.contact a.prime:hover{background:var(--acc-h)}
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(60px,8vw,100px);padding-top:18px;border-top:1px solid var(--line);color:var(--bone-3)}
 
 /* reveal */
@@ -271,7 +293,7 @@ section p strong{color:var(--bone);font-weight:650}
   .visor{grid-row:1;justify-self:start;width:min(48vw,200px)}
   .hero::after{background:linear-gradient(180deg,rgba(10,10,10,.6) 0%,rgba(10,10,10,.85) 45%,rgba(10,10,10,.96) 100%)}
   .rail{-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);padding-right:40px}
-  .about-grid,.leinn-grid,.pbody,.ref-head{grid-template-columns:1fr}
+  .about-grid,.leinn-grid,.pbody,.ref-head,.probs,.cos{grid-template-columns:minmax(0,1fr)}
   .pillars,.kit,.ref-cases{grid-template-columns:1fr}
   .base-card{grid-template-columns:1fr}
   .sk{grid-template-columns:1fr;gap:10px;margin:0!important}
@@ -298,28 +320,32 @@ section p strong{color:var(--bone);font-weight:650}
 
 <nav class="rnav osd" aria-label="Secciones">
   <a href="#inicio" aria-current="true"><span>Inicio</span><i></i></a>
+  <a href="#proyectos"><span>Proyectos</span><i></i></a>
   <a href="#quien-soy"><span>Quién soy</span><i></i></a>
   <a href="#leinn"><span>LEINN</span><i></i></a>
   <a href="#rivia"><span>Rivia</span><i></i></a>
-  <a href="#proyectos"><span>Proyectos</span><i></i></a>
   <a href="#contacto"><span>Contacto</span><i></i></a>
 </nav>
 
 <!-- ================= HERO ================= -->
 <header class="hero" id="inicio" data-sec>
-  <img class="poster" src="assets/hero-taj-mahal.jpg" alt="" aria-hidden="true">
+  <svg class="plan" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+    <g class="wall"><path d="M120 120H1080V660H120Z"/><path d="M500 120V330M500 410V660M500 400H620M700 400H1080M800 120V230M800 310V400M120 430H330M410 430H500M780 400V540M780 620V660"/></g>
+    <g class="thin"><path d="M500 330H580A80 80 0 0 1 500 410M620 400V480A80 80 0 0 0 700 400M800 230H880A80 80 0 0 1 800 310M330 430V350A80 80 0 0 1 410 430M780 540H860A80 80 0 0 1 780 620"/><path d="M210 112H400M210 128H400M590 112H720M590 128H720M880 112H1010M880 128H1010M1072 470V590M1088 470V590"/><path d="M820 420H1060M820 450H1060M920 420V450M980 420V450M520 600H640V650M520 625H640"/></g>
+    <g class="cota"><path d="M505 160H795M505 150V170M795 150V170M755 125V395M745 125H765M745 395H765M505 575H775M505 565V585M775 565V585"/><text x="630" y="150">3,00</text><text transform="translate(764 290) rotate(90)">2,80</text><text x="690" y="565">2,70</text></g>
+  </svg>
   <div class="tele osd" aria-hidden="true">
     <span class="mono">IG<i>.</i></span>
-    <span class="chips"><span>3 continentes</span><span class="hide-s">+10M interacciones</span><span>2023–2026</span></span>
+    <span class="chips"><span>Prácticas desde enero de 2027</span><span class="hide-s">Bizkaia</span></span>
   </div>
   <div class="hero-main">
     <div>
       <h1 class="name"><span>Iker</span><span class="l2">Garcinuño</span></h1>
-      <p class="lede">Ayudo a las empresas a transformarse y adaptarse a las nuevas generaciones: <strong>sistemas y procesos que funcionan, digitalización, captación de clientes y talento joven</strong>.</p>
+      <p class="lede">Busco <strong>prácticas en una empresa de reformas</strong>. Quiero aprender a llevar obra y, a cambio, ayudar a <strong>ordenar procesos, coordinar gremios y atraer gente joven</strong>.</p>
       <div class="acts">
         <a class="btn prime" href="#contacto">Hablemos
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn" href="#proyectos">Ver proyectos</a>
+        <a class="btn" href="#proyectos">Ver qué he hecho</a>
       </div>
     </div>
     <figure class="visor">
@@ -327,7 +353,7 @@ section p strong{color:var(--bone);font-weight:650}
     </figure>
   </div>
   <div class="route-out osd">
-    <a href="#quien-soy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Seguir</a>
+    <a href="#proyectos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Seguir</a>
     <span class="dash" aria-hidden="true"></span>
   </div>
 </header>
@@ -336,13 +362,28 @@ section p strong{color:var(--bone);font-weight:650}
 <!-- ================= NÚMEROS ================= -->
 <div class="band" aria-label="En números">
   <div class="wrap">
-    <div class="stat"><b><i>+</i>10M</b><span class="osd">Interacciones en redes</span></div>
-    <div class="stat"><b><i>+</i>3.500</b><span class="osd">Jugadores · Football Society</span></div>
+    <div class="stat"><b>26</b><span class="osd">Visitas y entrevistas en construcción</span></div>
+    <div class="stat"><b><i>+</i>3.500</b><span class="osd">Jugadores coordinados en torneos</span></div>
     <div class="stat"><b><i>+</i>210K€</b><span class="osd">Facturados con Rivia</span></div>
     <div class="stat"><b><i>+</i>10</b><span class="osd">Servicios B2B y B2C vendidos</span></div>
-    <div class="stat"><b>3</b><span class="osd">Continentes con proyectos</span></div>
+    <div class="stat"><b><i>+</i>10M</b><span class="osd">Interacciones en redes</span></div>
   </div>
 </div>
+
+<!-- ================= PROYECTOS ================= -->
+<section class="route" id="proyectos" data-sec aria-labelledby="t-proy">
+  <div class="wrap">
+    <div class="route-head rv">
+      <h2 class="h2" id="t-proy" style="margin:0">Qué he <em>hecho</em></h2>
+      <p class="osd">Pulsa un proyecto para abrirlo</p>
+    </div>
+    <div class="rail" role="tablist" aria-label="Proyectos" id="rail"></div>
+    <article class="panel" id="panel" role="tabpanel" aria-live="polite">
+      <div class="status osd"><span class="live" id="st"></span><span id="st2"></span></div>
+      <div class="pbody swap" id="pbody"></div>
+    </article>
+  </div>
+</section>
 
 <!-- ================= QUIÉN SOY (Motor + Hustler) ================= -->
 <section class="about" id="quien-soy" data-sec aria-labelledby="t-quien">
@@ -374,16 +415,16 @@ section p strong{color:var(--bone);font-weight:650}
 
     <div class="pillars">
       <article class="pill rv">
-        <div class="im"><img src="assets/charla-1.jpg" alt="Iker presentando delante de un público" loading="lazy"></div>
-        <div class="tx"><span class="n osd">01</span><h3>Comunicación, ventas y contenido</h3><span class="ex">Vendo y genero audiencia</span><p>Articulo ideas complejas y adapto el discurso a quien tengo delante: así negocio y vendo desde servicios tecnológicos hasta consultoría o eventos. Y llevo ese mismo mensaje a las redes, con contenido que genera tracción y audiencia para mi marca y para clientes.</p><span class="proof">+10M interacciones · +10 servicios vendidos</span></div>
-      </article>
-      <article class="pill rv">
         <div class="im"><img src="assets/radio.jpg" alt="Iker en una entrevista en Radio Euskadi" loading="lazy" style="object-position:50% 35%"></div>
-        <div class="tx"><span class="n osd">02</span><h3>Estrategia y procesos</h3><span class="ex">Escalo lo que funciona</span><p>Diseño estrategias de crecimiento y las llevo a la operativa: ordeno procesos, monto sistemas y uso IA para que el negocio funcione con eficacia y pueda crecer sin depender de una sola persona.</p><span class="proof">De un torneo a 9 en 3 países</span></div>
+        <div class="tx"><span class="n osd">01</span><h3>Estrategia y procesos</h3><span class="ex">Escalo lo que funciona</span><p>Diseño estrategias de crecimiento y las llevo a la operativa: ordeno procesos, monto sistemas y uso IA para que el negocio funcione con eficacia y pueda crecer sin depender de una sola persona.</p><span class="proof">De un torneo a 9 en 3 países</span></div>
       </article>
       <article class="pill rv">
         <div class="im"><img src="assets/charla-auditorio.jpg" alt="Iker dinamizando una sesión con un grupo grande" loading="lazy"></div>
-        <div class="tx"><span class="n osd">03</span><h3>Liderazgo y coordinación</h3><span class="ex">Desatasco proyectos</span><p>Entro a la trinchera cuando las cosas se complican: tomo el mando en fases críticas, pivoto proyectos estancados y coordino a equipos y personas para que todos tiren en la misma dirección.</p><span class="proof">Equipo de 14 · +3.500 jugadores coordinados</span></div>
+        <div class="tx"><span class="n osd">02</span><h3>Liderazgo y coordinación</h3><span class="ex">Desatasco proyectos</span><p>Entro a la trinchera cuando las cosas se complican: tomo el mando en fases críticas, pivoto proyectos estancados y coordino a equipos y personas para que todos tiren en la misma dirección.</p><span class="proof">Equipo de 14 · +3.500 jugadores coordinados</span></div>
+      </article>
+      <article class="pill rv">
+        <div class="im"><img src="assets/charla-1.jpg" alt="Iker presentando delante de un público" loading="lazy"></div>
+        <div class="tx"><span class="n osd">03</span><h3>Comunicación, ventas y contenido</h3><span class="ex">Vendo y genero audiencia</span><p>Articulo ideas complejas y adapto el discurso a quien tengo delante: así negocio y vendo desde servicios tecnológicos hasta consultoría o eventos. Y llevo ese mismo mensaje a las redes, con contenido que genera tracción y audiencia para mi marca y para clientes.</p><span class="proof">+10M interacciones · +10 servicios vendidos</span></div>
       </article>
     </div>
   </div>
@@ -405,11 +446,11 @@ section p strong{color:var(--bone);font-weight:650}
         <li><div><b>Empresa propia desde el primer año</b><span>Con mi equipo fundé Rivia en 2023: 14 personas y clientes reales.</span></div></li>
         <li><div><b>Aprender haciendo</b><span>Cada asignatura se aplica a un proyecto con dinero y clientes de verdad en juego.</span></div></li>
         <li><div><b>Viajes de aprendizaje</b><span>Proyectos y validación de negocio en tres continentes.</span></div></li>
-        <li><div><b>Reto final: transformar la construcción</b><span>Transformar la construcción para las nuevas generaciones, con prácticas en empresa desde enero.</span></div></li>
+        <li><div><b>Reto final: transformar la construcción</b><span>Prácticas en una empresa de reformas desde enero, con convenio de la universidad.</span></div></li>
       </ol>
     </div>
     <div class="kit rv">
-      <div><h3 class="osd">Formación</h3><ul><li><i class="lg" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg></i>Contabilidad</li><li><i class="lg" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></i>Diseño</li><li><i class="lg" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/></svg></i>IA aplicada</li><li><i class="lg" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></i>Estrategia comercial</li><li><i class="lg" style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></i>Sistemas y procesos</li></ul></div>
+      <div><h3 class="osd">Formación</h3><ul><li><i class="lg" style="background:var(--acc)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg></i>Contabilidad</li><li><i class="lg" style="background:var(--acc)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></i>Diseño</li><li><i class="lg" style="background:var(--acc)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/></svg></i>IA aplicada</li><li><i class="lg" style="background:var(--acc)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></i>Estrategia comercial</li><li><i class="lg" style="background:var(--acc)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></i>Sistemas y procesos</li></ul></div>
       <div><h3 class="osd">Herramientas</h3><ul><li><i class="lg" style="background:#D97757"><svg fill="#fff" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></i>Claude</li><li><i class="lg" style="background:#217346"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="#fff"/><path d="M8 7.5l8 9M16 7.5l-8 9" stroke="#217346" stroke-width="2.6" stroke-linecap="round"/></svg></i>Excel</li><li><i class="lg" style="background:#00C4CC"><svg fill="#fff" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"/></svg></i>Canva</li><li><i class="lg" style="background:#000"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l16 6-16 6z"/><path d="M4 12h16"/></svg></i>CapCut</li><li><i class="lg" style="background:#0866FF"><svg fill="#fff" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></i>Meta Ads</li><li><i class="lg" style="background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF)"><svg fill="#fff" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></i>Instagram</li><li><i class="lg" style="background:#000"><svg fill="#fff" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></i>TikTok</li></ul></div>
       <div><h3 class="osd">Idiomas</h3><ul><li><i class="lg flag" style="background:#AA151B"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect width="24" height="24" fill="#AA151B"/><rect y="6" width="24" height="12" fill="#F1BF00"/></svg></i>Español · nativo</li><li><i class="lg flag" style="background:#012169"><svg viewBox="0 0 60 60" width="30" height="30" aria-hidden="true"><rect width="60" height="60" fill="#012169"/><path d="M0 0l60 60M60 0L0 60" stroke="#fff" stroke-width="12"/><path d="M0 0l60 60M60 0L0 60" stroke="#C8102E" stroke-width="5"/><path d="M30 0v60M0 30h60" stroke="#fff" stroke-width="18"/><path d="M30 0v60M0 30h60" stroke="#C8102E" stroke-width="10"/></svg></i>Inglés · excelente</li></ul></div>
     </div>
@@ -429,39 +470,22 @@ section p strong{color:var(--bone);font-weight:650}
           <div><b>+210.000€</b><span>Facturados desde 2023</span></div>
           <div><b>3</b><span>Roles que he liderado</span></div>
         </div>
-        <span class="down">Los proyectos que vienen ahora nacieron aquí
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ================= PROYECTOS ================= -->
-<section class="route" id="proyectos" data-sec aria-labelledby="t-proy">
-  <div class="wrap">
-    <div class="route-head rv">
-      <h2 class="h2" id="t-proy" style="margin:0">Qué he <em>hecho</em></h2>
-      <p class="osd">Pulsa un proyecto para abrirlo</p>
-    </div>
-    <div class="rail" role="tablist" aria-label="Proyectos" id="rail"></div>
-    <article class="panel" id="panel" role="tabpanel" aria-live="polite">
-      <div class="status osd"><span class="live" id="st"></span><span id="st2"></span></div>
-      <div class="pbody swap" id="pbody"></div>
-    </article>
   </div>
 </section>
 
 <!-- ================= CONTACTO ================= -->
 <section class="land" id="contacto" data-sec aria-labelledby="t-contacto">
   <div class="wrap">
-    <h2 class="big rv" id="t-contacto">Let’s work<span class="script" aria-hidden="true">together</span></h2>
-    <p class="rv">Si tu empresa quiere adaptarse a las nuevas generaciones, te cuento qué haría en ella: menos papeleo, más clientes y gente joven que se quede.</p>
+    <h2 class="big rv" id="t-contacto">Manos a <em>la obra</em></h2>
+    <p class="rv">Si tienes una empresa de reformas y quieres mejorar cómo trabaja, llámame. Me gustaría conocerla y ver en qué puedo ayudar.</p>
     <div class="contact rv">
       <a class="prime" href="tel:+34688737179"><span class="osd">Teléfono</span><b>+34 688 737 179</b></a>
       <a href="mailto:ikgarcinuno19@gmail.com"><span class="osd">Correo</span><b>ikgarcinuno19@<wbr>gmail.com</b></a>
       <a href="https://www.linkedin.com/in/ikergarcinuno/" target="_blank" rel="noopener"><span class="osd">LinkedIn</span><b>Iker Garcinuño Fernández</b></a>
     </div>
-    <div class="foot osd"><span>Iker Garcinuño Fernández · 2026</span><span>Portada: Taj Mahal, India</span></div>
+    <div class="foot osd"><span>Iker Garcinuño Fernández · 2026</span></div>
   </div>
 </section>
 </main>
@@ -479,31 +503,41 @@ const ICON={
 
 /* ---- PROYECTOS: edita aquí textos e imágenes ---- */
 const P=[
- {id:"oficios",n:"Construcción",c:"#FFB020",icon:"helmet",y:"2026–hoy",
-  r:"Proyecto actual · con Alejandro Kamuchey · reto final de LEINN",k:"+25 empresas visitadas en el norte de España",
-  d:"La construcción y las reformas en Bizkaia tienen trabajo de sobra y no encuentran relevo. Hemos hablado con constructoras, reformistas, electricistas, instaladores, centros de FP e instituciones del sector, e incluso pasamos un día trabajando en obra. La conclusión: no basta con captar jóvenes, hay que modernizar cómo trabaja la empresa. Con eso hemos montado un sistema de obra que funciona con lo que la gente ya usa: una nota de voz, una foto o un correo. Yo llevo la parte de captación y retención de talento; Alejandro, la digitalización.",
-  nums:["Parte de obra por voz","Factura por foto","Margen de cada obra","Captación y retención","Ayudas de digitalización"],
-  l:"Escuchar al sector antes de venderle nada, y llevar a cada reunión algo ya montado con sus datos.",
-  img:"assets/construccion.jpg",bg:"#F3F5F8",fit:"contain",alt:"Mapa con más de 25 empresas visitadas en el norte de España",cap:"De nuestro vídeo de presentación · +25 empresas visitadas"},
+ {id:"oficios",n:"Construcción",c:"#F2B705",icon:"helmet",y:"2026–hoy",
+  r:"Proyecto actual · con Alejandro Kamuchey · reto final de LEINN",k:"26 visitas y entrevistas en el norte de España",
+  d:"Antes de proponer nada, hemos ido a escuchar: constructoras, empresas de reformas, instaladores, centros de formación e instituciones. También pasamos un día en obra, trabajando de albañiles. Con lo aprendido hemos montado entre los dos un prototipo que ordena la obra con lo que la gente ya usa: una nota de voz, una foto o un correo.",
+  nums:["Parte de obra por voz","Factura por foto","Margen de cada obra"],
+  l:"Primero se ordena el proceso y después se automatiza.",
+  img:"assets/obra-control.jpg",fit:"contain",bg:"#fff",alt:"Prototipo: presupuesto frente a gastado de una reforma, por capítulo",cap:"Nuestro prototipo, con datos inventados",
+  thumbs:["assets/obra-parte.jpg","assets/obra-factura.jpg"],
+  probs:[
+   {t:"Procesos",q:"Presupuestos, partes y facturas que se hacen a mano.",a:"Ordenar, automatizar con IA, analizar los datos y usarlos para decidir cómo crecer."},
+   {t:"Plazos y gremios",q:"Si un gremio se retrasa, para a todos los que vienen detrás.",a:"Planificación clara, avisos a tiempo y seguimiento de cada gremio."},
+   {t:"Mano de obra",q:"Hay trabajo de sobra y falta gente.",a:"Ofertas que atraigan a jóvenes, formación interna y motivos para quedarse."}],
+  work:[
+   {n:"Decoraciones Benzar",d:"Automatizar los presupuestos"},
+   {n:"Excade",d:"Automatizar los partes"},
+   {n:"Otra constructora",d:"Procesos administrativos"}],
+  seen:["Insignia","Montegui","Construcciones Loibe","Gotor Gestión","Construcciones VIR","Instalaciones Saracho"]},
  {id:"fs",n:"Football Society",c:"#3FA34D",photo:"assets/fs-logo-verde.jpg",y:"2023–hoy",
   r:"Fundador · marca, contenido y operaciones",k:"9 torneos en 3 países",
   d:"Marca y empresa de eventos de fútbol competitivo para cuadrillas. Cubrimos el hueco entre el fútbol federado (demasiado exigente) y los torneos de barrio (sin organización). Todos los posts y la coordinación de cada torneo, liderados por mí.",
   nums:["+3.500 jugadores","España, India y Corea","+32.000€ (2026)","+5M interacciones en redes"],
-  l:"Montar una marca desde cero, venderla a patrocinadores y coordinar a miles de personas en un mismo día.",
+  l:"Coordinar proveedores, plazos y a miles de personas en un mismo día. En una obra hace falta lo mismo.",
   img:"assets/fs-playa.jpg",alt:"Torneo de Football Society en la playa",cap:"Torneo en la playa · con patrocinadores como Coviran, Errea, Kaiku o El Correo",
   thumbs:["assets/fs-equipo.jpg","assets/fs-bandera.jpg","assets/fs-patrocinadores.png"]},
  {id:"v360",n:"360 Visuals",c:"#2F8FE0",logo:"assets/360-logo.png",y:"2024–hoy",
   r:"Tours virtuales 3D y tecnología NFC · Nueva York y Bilbao",k:"Prototipo en el gimnasio de San Mamés",
   d:"Escaneamos espacios en 3D para que se puedan recorrer desde el móvil: gimnasios, tiendas, laboratorios y autocaravanas. En gimnasios añadimos etiquetas NFC en las máquinas que abren un vídeo con el ejercicio: lo prototipamos para Bilbao Kirolak en el gimnasio de San Mamés. Clientes y pruebas con Bilbao Kirolak, Metropolitan, Crunch Fitness, Solace New York, Embassy o Makery Bilbo Lab.",
   nums:["San Mamés · Bilbao Kirolak","Tours 3D (Matterport)","NFC en máquinas","Crunch Fitness NY"],
-  l:"Vender tecnología a negocios físicos y explicar en dos minutos por qué les hace ganar clientes.",
+  l:"Llevar tecnología a negocios físicos. El mismo escaneo 3D sirve para enseñar una reforma antes y después.",
   img:"assets/360-bilbao-kirolak.png",fit:"contain",bg:"#000",alt:"Planta 3D de un polideportivo de Bilbao Kirolak",cap:"Escaneo 3D completo · Bilbao Kirolak",
   thumbs:["assets/360-solace-ny.jpg","assets/360-qfitness.jpg","assets/360-nfc.jpg"]},
  {id:"redes",n:"Contenido y redes",c:"#A855F7",icon:"reels",y:"2023–hoy",
   r:"Mi marca personal, mis proyectos y clientes",k:"+10 millones de interacciones",
   d:"Contenido y estrategia viral para mi marca personal, para mis proyectos y para clientes como Mondragon Unibertsitatea, Autocaravanas Getxo y Football Society. Idea, guion, grabación y edición, con Meta Ads cuando hace falta empujar.",
   nums:["Mondragon Unibertsitatea","Autocaravanas Getxo","Football Society","526K visualizaciones en 30 días"],
-  l:"Saber qué hace que un vídeo funcione y convertir esa atención en clientes.",
+  l:"Convertir la atención en clientes. También sirve para enseñar obras y atraer a gente joven.",
   img:"assets/contenido-viral.jpg",tall:1,alt:"Vídeo de contenido con 35,9 mil visualizaciones",cap:"Uno de los vídeos: 35,9 mil visualizaciones"},
  {id:"intl",n:"India y Corea",c:"#19C2A0",photo:"assets/hero-taj-mahal.jpg",y:"2025–2026",
   r:"Líder de proyecto · validación de modelos de negocio",k:"Proyectos en 3 continentes",
@@ -537,6 +571,13 @@ const tabs=[...rail.querySelectorAll(".wp")];
 const panel=$("#panel"),body=$("#pbody"),st=$("#st"),st2=$("#st2");
 let cur=-1;
 
+function obra(p){
+  return '<div class="obra"><h4 class="osd">Tres problemas que vemos en el sector</h4><ul class="probs">'+
+   p.probs.map(x=>'<li><h5>'+x.t+'</h5><p>'+x.q+'</p><p class="do"><b>Qué aporto</b>'+x.a+'</p></li>').join("")+'</ul>'+
+   '<div class="cos"><div><h4 class="osd">Procesos que estudiamos con empresas</h4><ul class="work">'+
+   p.work.map(x=>'<li><b>'+x.n+'</b><span>'+x.d+'</span></li>').join("")+'</ul></div>'+
+   '<div><h4 class="osd">También hemos visitado</h4><ul class="pnums">'+p.seen.map(x=>'<li>'+x+'</li>').join("")+'</ul></div></div></div>';
+}
 function render(p){
   const style=(p.fit?'object-fit:'+p.fit+';':'')+(p.bg?'background:'+p.bg+';':'');
   const thumbs=p.thumbs?'<div class="thumbs">'+p.thumbs.map(t=>'<img src="'+t+'" alt="" loading="lazy">').join("")+'</div>':"";
@@ -546,7 +587,7 @@ function render(p){
    '<p class="pdesc">'+p.d+'</p>'+
    '<div class="pnums">'+p.nums.map(n=>'<span>'+n+'</span>').join("")+'</div>'+
    '<div class="took"><span class="osd">Lo que me llevé</span><p>'+p.l+'</p></div></div>'+
-   '<figure class="shot"><div class="img'+(p.tall?' tall':'')+'"><img src="'+p.img+'" alt="'+p.alt+'" style="'+style+'"></div>'+thumbs+'<figcaption class="meta osd">'+p.cap+'</figcaption></figure>';
+   '<figure class="shot"><div class="img'+(p.tall?' tall':'')+'"><img src="'+p.img+'" alt="'+p.alt+'" style="'+style+'"></div>'+thumbs+'<figcaption class="meta osd">'+p.cap+'</figcaption></figure>'+(p.probs?obra(p):"");
   guard(body);
 }
 function select(i,focus){
