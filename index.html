@@ -111,7 +111,7 @@ section p strong{color:var(--bone);font-weight:650}
 /* ---------- stats band ---------- */
 .band::before{content:"";display:block;height:12px;background:repeating-linear-gradient(-45deg,var(--acc) 0 18px,var(--ground) 18px 36px)}
 .band{border-bottom:1px solid var(--line);background:var(--ground-2)}
-.band .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.band .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .stat{padding:clamp(20px,2.6vw,34px) clamp(10px,1.4vw,20px)}
 .stat+.stat{border-left:1px solid var(--line)}
 .stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(32px,3.6vw,56px);line-height:1;color:var(--bone)}
@@ -248,6 +248,7 @@ section p strong{color:var(--bone);font-weight:650}
 .swap.out{opacity:0;transform:translateY(10px);filter:blur(6px)}
 
 /* ficha de construcción: problemas y empresas */
+.obra .cos{margin-top:0}
 .obra{grid-column:1/-1;padding-top:clamp(22px,2.6vw,34px);border-top:1px solid color-mix(in oklab,var(--c) 50%,transparent)}
 .obra h4{margin:0 0 14px}
 .obra ul{margin:0;padding:0;list-style:none}
@@ -319,7 +320,7 @@ section p strong{color:var(--bone);font-weight:650}
 .js .rv:not(.in){opacity:0;transform:translateY(24px)}
 
 /* ---------- responsive ---------- */
-@media (max-width:1100px){.rnav{display:none}.band .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}.stat:nth-child(4){border-left:0}.stat:nth-child(n+4){border-top:1px solid var(--line)}}
+@media (max-width:1100px){.rnav{display:none}.band .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:900px){
   .hero-main{grid-template-columns:1fr;align-items:start;gap:30px;padding-bottom:120px}
   .visor{grid-row:1;justify-self:start;width:min(48vw,200px)}
@@ -348,12 +349,12 @@ section p strong{color:var(--bone);font-weight:650}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 /* ---------- quién soy (con LEINN y Rivia) ---------- */
 .me{--acc:var(--acc-ink);padding:clamp(70px,8vw,120px) 0;background:var(--bone);color:var(--ground)}
-.me-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,80px);align-items:start}
+.me-top{display:block}
 .me p{margin:0 0 1em;max-width:58ch;color:rgba(10,10,10,.76);font-size:clamp(16px,1.2vw,18px)}
 .me p strong{color:var(--ground)}
 .me .big-p{max-width:30ch;font-size:clamp(20px,1.8vw,26px);line-height:1.35;font-weight:650;color:var(--ground)}
-.me-study{padding:22px 24px 8px;border-radius:var(--r);background:#fff;border:1px solid rgba(10,10,10,.08)}
-.me-study .acr{display:block;font-family:var(--display);font-size:clamp(56px,6vw,88px);line-height:.85;color:var(--acc)}
+.me-study{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px clamp(20px,3vw,40px);align-items:center;padding:22px clamp(20px,2.4vw,28px) 10px;border-radius:var(--r);background:#fff;border:1px solid rgba(10,10,10,.08)}
+.me-study .acr{grid-row:1/3;margin:0 0 12px;font-weight:400;font-family:var(--display);font-size:clamp(56px,6vw,88px);line-height:.85;color:var(--acc)}
 .me-study .full{margin:10px 0 8px;font-weight:700;color:var(--ground)}
 .me-rivia{--acc:#F2B705;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,36px);align-items:center;margin-top:clamp(22px,3vw,34px);padding:clamp(18px,2.4vw,26px);border-radius:var(--r);background:var(--ground);color:var(--bone)}
 .me-rivia .pad{width:clamp(92px,9vw,124px);border-radius:var(--r-s)}
@@ -371,7 +372,7 @@ section p strong{color:var(--bone);font-weight:650}
 .me .pillars{--acc:#F2B705;margin-top:clamp(22px,3vw,34px)}
 .me .pill{color:var(--bone)}.me .pill p{margin:0;max-width:none;color:var(--bone-2);font-size:16px}
 @media (max-width:900px){
-  .me-top{grid-template-columns:minmax(0,1fr)}
+  .me-study{grid-template-columns:minmax(0,1fr)}.me-study .acr{grid-row:auto}
   .me-rivia{grid-template-columns:auto minmax(0,1fr)}
   .me-rivia .rv-data{grid-column:1/-1;min-width:0}
 }
@@ -389,7 +390,6 @@ section p strong{color:var(--bone);font-weight:650}
   .kit:not(.open)>div:not(:first-child){display:none}
   .kit-more{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 18px;border-radius:999px;border:1px solid rgba(10,10,10,.3);background:#fff;color:var(--ground);font:inherit;font-weight:650;font-size:15px;cursor:pointer}
   .me-rivia .rv-data{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.me-rivia .rv-data div{padding:10px}.me-rivia .rv-data b{font-size:20px}.me-rivia .rv-data span{font-size:13px}
-  .band .stat.s5{display:none}
   .band .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
   .band .stat:nth-child(odd){border-left:0}
 }
@@ -401,7 +401,7 @@ section p strong{color:var(--bone);font-weight:650}
 <nav class="rnav osd" aria-label="Secciones">
   <a href="#inicio" aria-current="true"><span>Inicio</span><i></i></a>
   <a href="#proyectos"><span>Proyectos</span><i></i></a>
-  <a href="#quien-soy"><span>Quién soy</span><i></i></a>
+  <a href="#quien-soy"><span>Trayectoria</span><i></i></a>
   <a href="#practicas"><span>Prácticas</span><i></i></a>
   <a href="#contacto"><span>Contacto</span><i></i></a>
 </nav>
@@ -421,11 +421,6 @@ section p strong{color:var(--bone);font-weight:650}
     <div>
       <h1 class="name"><span>Iker</span><span class="l2">Garcinuño</span></h1>
       <p class="lede">Busco <strong>prácticas en una empresa de reformas</strong>. Quiero aprender a llevar obra y, a cambio, ayudar a <strong>facilitar procesos digitales, coordinar gremios y conseguir oportunidades</strong>.</p>
-      <div class="acts">
-        <a class="btn prime" href="#contacto">Hablemos
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn" href="#proyectos">Ver qué he hecho</a>
-      </div>
     </div>
     <figure class="visor">
       <img src="assets/hero-obra.jpg" alt="Iker Garcinuño con casco y chaleco en una obra" width="390" height="488" style="object-position:50% 50%">
@@ -441,11 +436,10 @@ section p strong{color:var(--bone);font-weight:650}
 <!-- ================= NÚMEROS ================= -->
 <div class="band" aria-label="En números">
   <div class="wrap">
-    <div class="stat"><b>28</b><span class="osd">Empresas de construcción visitadas</span></div>
     <div class="stat"><b><i>+</i>3.500</b><span class="osd">Jugadores coordinados en torneos</span></div>
     <div class="stat"><b><i>+</i>210K€</b><span class="osd">Facturados con Rivia</span></div>
     <div class="stat"><b><i>+</i>10</b><span class="osd">Servicios B2B y B2C vendidos</span></div>
-    <div class="stat s5"><b><i>+</i>10M</b><span class="osd">Interacciones en redes</span></div>
+    <div class="stat"><b><i>+</i>10M</b><span class="osd">Interacciones en redes</span></div>
   </div>
 </div>
 
@@ -469,14 +463,8 @@ section p strong{color:var(--bone);font-weight:650}
 <section class="me" id="quien-soy" data-sec aria-labelledby="t-me">
   <div class="wrap">
     <div class="me-top">
-      <div class="rv">
-        <span class="kicker osd">Quién soy</span>
-        <h2 class="h2" id="t-me">El motor</h2>
-        <p class="big-p">Conectar el talento humano con el crecimiento real del negocio.</p>
-        <p>Lidero equipos y cojo <strong>proyectos estancados para darles tracción comercial</strong>. Lo he hecho en <strong>Berlín, Nueva York, India y Corea del Sur</strong>; ahora lo aplico a la <strong>construcción y las reformas en Bizkaia</strong>.</p>
-      </div>
       <div class="me-study rv">
-        <span class="acr">LEINN</span>
+        <h2 class="acr" id="t-me">LEINN</h2>
         <p class="full">Liderazgo Emprendedor e Innovación · Mondragon Unibertsitatea</p>
         <p>Último año. Sin clases magistrales: se aprende <strong>montando empresas reales desde el primer día</strong>, con clientes, facturación y objetivos de verdad.</p>
       </div>
@@ -496,7 +484,7 @@ section p strong{color:var(--bone);font-weight:650}
     <div class="pillars">
       <article class="pill rv">
         <div class="im"><img src="assets/radio.jpg" alt="Iker en una entrevista en Radio Euskadi" loading="lazy" style="object-position:50% 35%"></div>
-        <div class="tx"><span class="n osd">01</span><h3>Estrategia y procesos</h3><span class="ex">Escalo lo que funciona</span><p>Diseño estrategias de crecimiento y las llevo a la operativa: ordeno procesos, monto sistemas y uso IA para que el negocio funcione con eficacia y pueda crecer sin depender de una sola persona.</p><span class="proof">De un torneo a 9 en 3 países</span></div>
+        <div class="tx"><span class="n osd">01</span><h3>Estrategia y procesos</h3><span class="ex">Escalo lo que funciona</span><p>Diseño estrategias de crecimiento y las llevo a la operativa: ordeno procesos, monto sistemas y uso IA para que el negocio funcione con eficacia y pueda crecer sin depender de una sola persona.</p><span class="proof">De 1 torneo a +9 en un año</span></div>
       </article>
       <article class="pill rv">
         <div class="im"><img src="assets/charla-auditorio.jpg" alt="Iker dinamizando una sesión con un grupo grande" loading="lazy"></div>
@@ -566,10 +554,6 @@ const P=[
   nums:["Parte de obra por voz","Factura por foto","Margen de cada obra"],
   img:"assets/obra-control.jpg",fit:"contain",bg:"#fff",alt:"Prototipo: presupuesto frente a gastado de una reforma, por capítulo",cap:"Nuestro prototipo (datos inventados) y, a la derecha, en obra con Alejandro",
   thumbs:["assets/obra-parte.jpg","assets/obra-cascos.jpg"],
-  probs:[
-   {t:"Procesos",q:"Presupuestos, partes y facturas que se hacen a mano.",a:"Ordenar, automatizar con IA, analizar los datos y usarlos para decidir cómo crecer."},
-   {t:"Plazos y gremios",q:"Si un gremio se retrasa, para a todos los que vienen detrás.",a:"Planificación clara, avisos a tiempo y seguimiento de cada gremio."},
-   {t:"Mano de obra",q:"Hay trabajo de sobra y falta gente.",a:"Ofertas que atraigan a jóvenes, formación interna y motivos para quedarse."}],
   work:[
    {n:"Prest",d:"Automatizar la entrada de facturas",st:"Servicio dado"},
    {n:"Decoraciones Benzar",d:"Automatizar los presupuestos",st:"Servicio dado"},
@@ -578,7 +562,7 @@ const P=[
  {id:"fs",n:"Football Society",c:"#3FA34D",photo:"assets/fs-logo-verde.jpg",y:"2023–hoy",
   r:"Fundador · marca, contenido y operaciones",k:"9 torneos en 3 países",
   d:"Marca y empresa de eventos de fútbol competitivo para cuadrillas. Cubrimos el hueco entre el fútbol federado (demasiado exigente) y los torneos de barrio (sin organización). Todos los posts y la coordinación de cada torneo, liderados por mí.",
-  nums:["+3.500 jugadores","España, India y Corea","+32.000€ (2026)","+5M interacciones en redes"],
+  nums:["+3.500 jugadores","+50 empresas colaboradoras","España, India y Corea","+32.000€ (2026)","+5M interacciones en redes"],
   l:"Coordinar proveedores, plazos y a miles de personas en un mismo día. En una obra hace falta lo mismo.",
   img:"assets/fs-playa.jpg",alt:"Torneo de Football Society en la playa",cap:"Torneo en la playa · con patrocinadores como Coviran, Errea, Kaiku o El Correo",
   thumbs:["assets/fs-equipo.jpg","assets/fs-bandera.jpg","assets/fs-patrocinadores.png"]},
@@ -629,8 +613,7 @@ const panel=$("#panel"),body=$("#pbody"),st=$("#st"),st2=$("#st2");
 let cur=-1;
 
 function obra(p){
-  return '<div class="obra"><h4 class="osd">Tres problemas que vemos en el sector</h4><ul class="probs">'+
-   p.probs.map(x=>'<li><h5>'+x.t+'</h5><p>'+x.q+'</p><p class="do"><b>Qué aporto</b>'+x.a+'</p></li>').join("")+'</ul>'+
+  return '<div class="obra">'+
    '<div class="cos"><div><h4 class="osd">Servicios y procesos con empresas</h4><ul class="work">'+
    p.work.map(x=>'<li><b>'+x.n+'</b><span>'+x.d+' <em>'+x.st+'</em></span></li>').join("")+'</ul></div>'+
    '<div><h4 class="osd">También hemos visitado</h4><ul class="pnums">'+p.seen.map(x=>'<li>'+x+'</li>').join("")+'</ul></div></div></div>';
@@ -644,7 +627,7 @@ function render(p){
    '<p class="pdesc">'+p.d+'</p>'+
    '<div class="pnums">'+p.nums.map(n=>'<span>'+n+'</span>').join("")+'</div>'+
    (p.l?'<div class="took"><span class="osd">Lo que me llevé</span><p>'+p.l+'</p></div>':'')+'</div>'+
-   '<figure class="shot"><div class="img'+(p.tall?' tall':'')+'"><img src="'+p.img+'" alt="'+p.alt+'" style="'+style+'"><button type="button" class="iarr l" data-go="-1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="iarr r" data-go="1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+thumbs+'<figcaption class="meta osd">'+p.cap+'</figcaption></figure>'+(p.probs?obra(p):"");
+   '<figure class="shot"><div class="img'+(p.tall?' tall':'')+'"><img src="'+p.img+'" alt="'+p.alt+'" style="'+style+'"><button type="button" class="iarr l" data-go="-1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="iarr r" data-go="1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+thumbs+'<figcaption class="meta osd">'+p.cap+'</figcaption></figure>'+(p.work?obra(p):"");
   guard(body);
 }
 function select(i,focus){
